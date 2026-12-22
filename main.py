@@ -2,6 +2,8 @@
 
 import os
 
+# Gate: /output/entry.txt must be UTF-8 text of 1-140 characters.
+# This line is 82 characters, so it fits without feeling crammed.
 ENTRY = (
     "Battery 3%. Estimated time remaining: "
     "one good decision, or roughly four of yours."
